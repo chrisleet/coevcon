@@ -1,0 +1,62 @@
+﻿Record Type,Item,Quantity,Unit Price USD,Total USD,Size / Unit,Supplier,Availability / Notes,Product URL,Pickup Location,Pickup Hours / Timing,Store URL,Related URL
+BOM,Monstera — artificial,12,49.99,599.88,"35½ in tall
+7½ in inner pot","IKEA
+FEJKA 106.152.44","Advertised price verified.
+SF quantity / pickup unconfirmed.",https://www.ikea.com/us/en/p/fejka-artificial-potted-plant-indoor-outdoor-monstera-10615244/,,,,
+BOM,Bird of paradise — artificial,4,89.99,359.96,"70¾ in tall
+9 in inner pot","IKEA
+FEJKA 706.106.01","Advertised price verified.
+SF quantity / pickup unconfirmed.",https://www.ikea.com/us/en/p/fejka-artificial-potted-plant-indoor-outdoor-bird-of-paradise-70610601/,,,,
+BOM,Lace fern — live,3,24,72,1-gallon nursery pot,"Heron’s Head Nursery
+Microlepia strigosa","Listed in stock; pickup ~24 hr.
+Three units not confirmed.",https://heronsheadnursery.com/products/microlepiastrigosa,,,,
+BOM,Compact sword fern — live,3,23,69,1-gallon nursery pot,"Heron’s Head Nursery
+Nephrolepis Compacta","Listed in stock; pickup ~24 hr.
+Three units not confirmed.",https://heronsheadnursery.com/products/nephrolepis-cordifolia-compacta-pp,,,,
+BOM,Ivy garland — artificial,30,4.99,149.7,4½ ft per strand,"IKEA
+SMYCKA 706.376.67","Advertised price verified.
+SF quantity / pickup unconfirmed.",https://www.ikea.com/us/en/p/smycka-artificial-garland-indoor-outdoor-ivy-70637667/,,,,
+BOM,Flat preserved moss mat,2,30,60,"18 × 48 in
+6 sq ft each","FSS J330
+Michaels backup","Planning allowance.
+FSS quote / stock / access pending.",https://www.fss.com/dried-and-preserved-items-(250000)/dried-and-preserved-mosses-(255000)/18-inch-by-48-inch-moss-mat-(13003302)/,,,,
+BOM,Basic setup supplies,1,40,40,One supply allowance,Local hardware / craft,"Allowance for ties, line,
+adhesive and fern saucers.",,,,,
+Summary,Budget,,,1500,,,,,,,,
+Summary,Goods and supplies,,,1350.54,,,,,,,,
+Summary,Tax reserve,,,135.05,,,10% planning reserve; replace with actual checkout tax.,,,,,
+Summary,Planned total,,,1485.59,,,,,,,,
+Summary,Budget remaining,,,14.41,,,,,,,,
+Coverage,Plants in pots,22,,,plants,,,,,,,
+Coverage,Ivy strand length (linear ft),135,,,linear ft,,4.5 ft per strand,https://www.ikea.com/us/en/p/smycka-artificial-garland-indoor-outdoor-ivy-70637667/,,,,
+Coverage,Moss coverage (sq ft),12,,,sq ft,,6 sq ft per mat,https://www.fss.com/dried-and-preserved-items-(250000)/dried-and-preserved-mosses-(255000)/18-inch-by-48-inch-moss-mat-(13003302)/,,,,
+Pickup,,,,,,IKEA San Francisco,"Confirm the BOM quantities at the SF store, plus an available pickup slot. Click & Collect: free with IKEA Family; otherwise $2.",,"945 Market St, San Francisco
+Vehicle pickup: 440 Stevenson St","Daily 11 a.m.–7 p.m.
+Orders held 24 hours",https://www.ikea.com/us/en/stores/san-francisco/,
+Pickup,,,,,,Heron’s Head Nursery,"Confirm the BOM quantities of 1-gallon lace and Compacta sword ferns. Both pages list stock, but counts are not shown.",,"98 Jennings St, San Francisco
+415-510-2500","Daily 9:30 a.m.–5 p.m.
+Pickup usually ready in 24 hr",https://heronsheadnursery.com/,
+Pickup,,,,,,Floral Supply Syndicate,"Request J330 mats in the BOM quantity. Confirm stock, a quote within the BOM allowance, and trade purchasing eligibility. Transfers may take extra time or carry freight charges.",,"901 16th St, Suite 1220, SF
+415-986-5443","Public overlap: Wed–Fri 8–1
+Sat 8–noon",https://www.fss.com/locations/san_francisco.php,https://sfflowermarket.org/visit-us/
+Pickup,,,,,,Michaels Colma — backup,"Request item 10629852, SuperMoss 18 × 48 in mat. Catalog lists $22.49 each. Colma-specific availability was not verified; listing availability is inconsistent.",,"4925 Junipero Serra Blvd, Colma
+650-992-7271","Outside San Francisco
+Check pickup time / inventory",https://locations.michaels.com/CA/Colma/9055,https://www.michaels.com/product/supermoss-instant-green-allpurpose-moss-mat-10629852
+Moss detail,"FSS J330 moss mat, 18 × 48 in",,,,,,"SF product: Preserved, color-enhanced real moss. Each mat covers 6 sq ft. Current price requires login / quote.",https://www.fss.com/dried-and-preserved-items-(250000)/dried-and-preserved-mosses-(255000)/18-inch-by-48-inch-moss-mat-(13003302)/,,,,
+Moss detail,"SuperMoss Instant Green, item 10629852",,,,,,"Retail backup: 18 × 48 in dried moss mat, listed $22.49 each. Recheck the unit price and local quantity before ordering.",https://www.michaels.com/product/supermoss-instant-green-allpurpose-moss-mat-10629852,,,,
+Moss detail,Flexible mesh backing; cut to fit,,,,,,"Backing and installation: SuperMoss describes preserved moss bonded to mesh. Apply with double-sided adhesive, spray adhesive or hot glue.",https://www.supermoss.com/product/instantgreen-moss-mat/,,,,
+Note,BOM,,,,,,"SF pickup target: November 30–December 6, 2026. Proposed quantities; no orders placed.",,,,,
+Note,BOM,,,,,,Ivy coverage is total strand length. Doubling strands for density reduces the length decorated.,,,,,
+Note,BOM,,,,,,Fern size refers to the nursery container. Current fern height and canopy spread are not published.,,,,,
+Note,BOM,,,,,,"Budget uses supplied pots and existing supports. Decorative planters, stands, transport and labor are excluded.",,,,,
+Note,BOM,,,,,,Each 18 × 48 in moss mat covers 6 sq ft. See Pickup for the $22.49 retail backup and local stock caveats.,,,,,
+Note,BOM,,,,,,"Prices checked November 28, 2026. Confirm quantities and pickup dates before paying. No discounts assumed.",,,,,
+Note,Pickup,,,,,,"Target pickup week: November 30–December 6, 2026. All times are local to San Francisco.",,,,,
+Note,Pickup,,,,,,1. Resolve IKEA SF quantities first; the city-format store does not carry the full range.,,,,,
+Note,Pickup,,,,,,"2. Confirm fern counts. If Compacta is short, substitute same-size lace ferns at $24 each (+$1 per swap).",,,,,
+Note,Pickup,,,,,,"3. Confirm FSS purchasing eligibility, price and mats in stock. Use the Michaels listing as a backup lead.",,,,,
+Note,Pickup,,,,,,4. Schedule collection close to setup. IKEA holds Click & Collect orders for only 24 hours.,,,,,
+Note,Pickup,,,,,,Flower Market public access next week is December 2–5. FSS closes at noon on Saturday.,,,,,https://sfflowermarket.org/visit-us/
+Note,Pickup,,,,,,FSS is wholesale only. Public access to the market does not by itself establish permission to buy from FSS.,,,,,
+Note,Pickup,,,,,,"Potential IKEA promotion: $10 off each qualifying $100, up to $100, through November 30, for eligible members.",,,,,https://www.ikea.com/us/en/stores/san-francisco/
+Note,Pickup,,,,,,"Promotion is excluded from the budget. Eligibility, stock, pickup timing and the checkout total still need confirming.",,,,,

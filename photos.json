@@ -1,0 +1,50 @@
+{
+  "Monstera — artificial": {
+    "file": "images/monstera.jpg",
+    "alt": "Artificial monstera in a woven basket on a sideboard",
+    "credit": "IKEA",
+    "credit_url": "https://www.ikea.com/us/en/p/fejka-artificial-potted-plant-indoor-outdoor-monstera-10615244/"
+  },
+  "Bird of paradise — artificial": {
+    "file": "images/bird-of-paradise.jpg",
+    "alt": "Tall artificial bird of paradise plant beside a sofa",
+    "credit": "IKEA",
+    "credit_url": "https://www.ikea.com/us/en/p/fejka-artificial-potted-plant-indoor-outdoor-bird-of-paradise-70610601/"
+  },
+  "Lace fern — live": {
+    "file": "images/lace-fern.jpg",
+    "alt": "Lace fern (Microlepia strigosa) with finely divided bright green fronds",
+    "credit": "Heron’s Head Nursery",
+    "credit_url": "https://heronsheadnursery.com/products/microlepiastrigosa"
+  },
+  "Compact sword fern — live": {
+    "file": "images/sword-fern.jpg",
+    "alt": "Sword fern (Nephrolepis cordifolia) fronds seen from above",
+    "credit": "Forest & Kim Starr",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Starr_070221-4863_Nephrolepis_cordifolia.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "note": "species photo, cropped; not the nursery’s stock"
+  },
+  "Ivy garland — artificial": {
+    "file": "images/ivy-garland.jpg",
+    "alt": "Artificial ivy garland laid along a set dinner table",
+    "credit": "IKEA",
+    "credit_url": "https://www.ikea.com/us/en/p/smycka-artificial-garland-indoor-outdoor-ivy-70637667/"
+  },
+  "Flat preserved moss mat": {
+    "file": "images/moss-mat.jpg",
+    "alt": "Partly unrolled preserved moss mat",
+    "credit": "Floral Supply Syndicate",
+    "credit_url": "https://www.fss.com/dried-and-preserved-items-(250000)/dried-and-preserved-mosses-(255000)/18-inch-by-48-inch-moss-mat-(13003302)/"
+  },
+  "Basic setup supplies": {
+    "file": "images/setup-supplies.jpg",
+    "alt": "Assorted black, green and blue cable ties",
+    "credit": "Silverxxx",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Cable_ties.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "note": "illustrative, cropped"
+  }
+}

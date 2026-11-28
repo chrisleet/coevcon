@@ -119,6 +119,19 @@ def photo_for(item: str) -> dict | None:
     return None
 
 
+def confirm_html(row: dict) -> str:
+    """Green 'Confirmed' box, with where the confirmation came from."""
+    confirmed = prose(row.get("Confirmed") or "")
+    if not confirmed:
+        return ""
+    source = prose(row.get("Confirmation Source") or "")
+    source_html = f'<span class="confirm__source">Source: {e(source)}</span>' if source else ""
+    return (
+        '<div class="confirm"><span class="confirm__mark" aria-hidden="true">✓</span>'
+        f'<p><b>Confirmed</b> {e(confirmed)}{source_html}</p></div>'
+    )
+
+
 def credit_html(photo: dict) -> str:
     parts = [f'Photo: {ext(photo["credit_url"], photo["credit"])}']
     if photo.get("license"):
@@ -221,6 +234,7 @@ def item_card(row: dict) -> str:
     <h3>{e(name)}</h3>
     <p class="card__price"><span>{count(row['Quantity'])} × {money(row['Unit Price USD'])}</span><strong>{money(row['Total USD'])}</strong></p>
     <dl class="facts">{dl}</dl>
+    {confirm_html(row)}
     <div class="card__foot">{link}{credit}</div>
   </div>
 </article>"""
@@ -228,6 +242,8 @@ def item_card(row: dict) -> str:
 
 def items() -> str:
     cards = "".join(item_card(r) for r in BOM)
+    n_confirmed = sum(1 for r in BOM if prose(r.get("Confirmed") or ""))
+    confirmed_note = f" Stock confirmed for {n_confirmed} of {len(BOM)}." if n_confirmed else ""
     if GOODS is not None:
         cards += f"""
 <a class="card card--total" href="#budget">
@@ -240,7 +256,7 @@ def items() -> str:
 <section class="wrap section" id="items">
   <header class="section__head">
     <h2>The items</h2>
-    <p>{len(BOM)} line items. Quantities are proposed, not ordered.</p>
+    <p>{len(BOM)} line items. Quantities are proposed, not ordered.{confirmed_note}</p>
   </header>
   <div class="cards">{cards}</div>
 </section>"""
@@ -336,7 +352,9 @@ def note_item(row: dict, text: str | None = None) -> str:
     text = prose(row["Availability / Notes"]) if text is None else text
     links = [row[c] for c in ("Product URL", "Store URL", "Related URL") if row[c]]
     tail = "".join(f" {ext(u, host(u))}" for u in links)
-    return f"<li>{e(text)}{tail}</li>"
+    confirm = confirm_html(row)
+    cls = ' class="is-done"' if confirm else ""
+    return f"<li{cls}><span>{e(text)}{tail}</span>{confirm}</li>"
 
 
 def pickup() -> str:
@@ -361,6 +379,7 @@ def pickup() -> str:
 <article class="panel stop">
   <h3>{e(row['Supplier'])}</h3>
   <p>{e(prose(row['Availability / Notes']))}</p>
+  {confirm_html(row)}
   <dl class="facts">
     <dt>Where</dt><dd>{'<br>'.join(where_html)}</dd>
     <dt>When</dt><dd>{'<br>'.join(e(ln) for ln in lines(row['Pickup Hours / Timing']))}</dd>

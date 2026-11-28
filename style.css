@@ -143,6 +143,15 @@ a:hover { color: var(--forest); }
 .card--total p:nth-child(3) { color: var(--cream-2); }
 .card--total__more { margin-top: 14px; font-weight: 600; color: #fff; }
 
+/* ---------- confirmations ---------- */
+.confirm { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; padding: 10px 12px; background: var(--tint); border-radius: 10px; font-size: .9rem; line-height: 1.45; }
+.confirm__mark { flex: none; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; background: var(--leaf); color: #fff; font-size: .75rem; font-weight: 700; display: grid; place-items: center; }
+.confirm b { display: block; font-size: .74rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--forest-2); }
+.confirm__source { display: block; color: var(--ink-2); font-size: .82rem; margin-top: 2px; }
+.steps li.is-done::before { content: "✓"; background: var(--tint); color: var(--leaf); font-weight: 700; }
+.steps li.is-done > span { color: var(--ink-2); }
+.steps li.is-done .confirm { margin-top: 8px; }
+
 /* ---------- budget ---------- */
 .budget { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 .table-wrap { padding: 6px 0; overflow-x: auto; }

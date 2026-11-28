@@ -13,6 +13,7 @@ python3 build.py   # rewrites index.html (standard library only)
 ```
 
 - Rows are grouped by the `Record Type` column: `BOM`, `Summary`, `Coverage`, `Pickup`, `Moss detail`, `Note`.
+- Fill in `Confirmed` and `Confirmation Source` on any row to show a green "Confirmed" box with its source. A numbered pickup step with `Confirmed` set is shown as done.
 - Photos are matched to `BOM` rows by item name in `photos.json`. An item with no entry gets a placeholder.
 
 ## Photos
